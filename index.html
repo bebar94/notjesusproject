@@ -80,6 +80,28 @@ footer a:hover{color:#E8E6E0}
 .artist-row:hover .artist-name{color:#fff}
 .artist-row:hover .artist-handle{color:#999}
 .about-closing{font-family:'EB Garamond',serif;font-size:1.2rem;font-weight:400;line-height:1.4;color:#999;margin-top:3rem}
+.card-hidden{padding:0 0.5rem}
+.card-hidden .card-name{max-width:100%;overflow-wrap:anywhere}
+
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:600px){
+  header{padding:1.5rem 1.25rem;gap:1.2rem}
+  .header-right{gap:1rem;width:100%;justify-content:space-between}
+  nav{gap:1.1rem}
+  nav a{white-space:nowrap;letter-spacing:0.08em}
+  .lang-switcher{padding-left:1rem}
+  .intro{padding:3rem 1.25rem 2.5rem}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .card-hidden .card-num{margin-bottom:0.4rem}
+  .card-hidden .card-name{font-size:0.7rem;letter-spacing:0.06em}
+  .card-country{font-size:0.58rem}
+  .cta-bar{flex-direction:column;align-items:flex-start;gap:1.5rem;padding:2.5rem 1.25rem}
+  .cta-text{max-width:none}
+  .about-page{padding:3rem 1.25rem}
+  footer{flex-direction:column;align-items:flex-start;gap:0.6rem;padding:1.5rem 1.25rem}
+}
 </style>
 </head>
 <body>
